@@ -1,0 +1,195 @@
+============================================================
+                  SparseMatrix Test
+============================================================
+
+[Test 1] (constructor): [PASS]
+
+Current state: 
+===SparseMatrix Info===
+Dimensions : 3 x 3
+Capacity   : 9 elements
+Non-zero   : 0
+Sparsity   : 100.0%
+Elements   : (empty)
+=======================
+
+------------------------------------------------------------
+
+[Test 2] (negative dimensions throw exception): [PASS]
+
+  Exception: Dimensions must be positive!
+
+------------------------------------------------------------
+
+[Test 3] (operator+= insert): [PASS]
+
+Current state: 
+===SparseMatrix Info===
+Dimensions : 3 x 3
+Capacity   : 9 elements
+Non-zero   : 3
+Sparsity   : 66.7%
+Elements   : 
+  [0][0] = 1.5
+  [1][1] = 2.5
+  [2][2] = 3.5
+=======================
+
+------------------------------------------------------------
+
+[Test 4] (operator+= out of bounds throws): [PASS]
+
+  Exception: Index out of bounds!
+
+------------------------------------------------------------
+
+[Test 5] (operator[] search by value): [PASS]
+
+Current state: 
+===SparseMatrix Info===
+Dimensions : 3 x 3
+Capacity   : 9 elements
+Non-zero   : 1
+Sparsity   : 88.9%
+Elements   : 
+  [0][1] = 7.7
+=======================
+
+------------------------------------------------------------
+
+[Test 6] (operator[] value not found throws): [PASS]
+
+  Exception: Value not found in matrix!
+
+------------------------------------------------------------
+
+[Test 7] (operator-= delete existing element): [PASS]
+
+Current state: 
+===SparseMatrix Info===
+Dimensions : 3 x 3
+Capacity   : 9 elements
+Non-zero   : 0
+Sparsity   : 100.0%
+Elements   : (empty)
+=======================
+
+------------------------------------------------------------
+
+[Test 8] (operator-= out of bounds throws): [PASS]
+
+  Exception: Index out of bounds!
+
+------------------------------------------------------------
+
+[Test 9] (operator-= non-existing element throws): [PASS]
+
+Exception: Element not found at given position!
+
+------------------------------------------------------------
+
+[Test 10] (operator! clear): [PASS]
+
+Current state: 
+===SparseMatrix Info===
+Dimensions : 3 x 3
+Capacity   : 9 elements
+Non-zero   : 0
+Sparsity   : 100.0%
+Elements   : (empty)
+=======================
+
+------------------------------------------------------------
+
+[Test 11] (copy constructor): [PASS]
+
+Current state (original): ===SparseMatrix Info===
+Dimensions : 3 x 3
+Capacity   : 9 elements
+Non-zero   : 1
+Sparsity   : 88.9%
+Elements   : 
+  [0][0] = 10.0
+=======================
+
+Current state (copy modified): ===SparseMatrix Info===
+Dimensions : 3 x 3
+Capacity   : 9 elements
+Non-zero   : 2
+Sparsity   : 77.8%
+Elements   : 
+  [0][0] = 10.0
+  [2][2] = 99.0
+=======================
+
+------------------------------------------------------------
+
+[Test 12] (copy assignment): [PASS]
+
+Current state (assigned): ===SparseMatrix Info===
+Dimensions : 3 x 3
+Capacity   : 9 elements
+Non-zero   : 1
+Sparsity   : 88.9%
+Elements   : 
+  [0][0] = 5.0
+=======================
+
+------------------------------------------------------------
+
+[Test 13] (self-assignment): [PASS]
+
+------------------------------------------------------------
+
+[Test 14] (operator== and operator!=): [PASS]
+
+------------------------------------------------------------
+
+[Test 15] (operator < / > (size-based ordering)): [PASS]
+
+------------------------------------------------------------
+
+[Test 16] (operator <= and >= with equal matrices):): [PASS]
+
+------------------------------------------------------------
+
+[Test 17] (toString (agregate info)): [PASS]
+
+Current state: 
+===SparseMatrix Info===
+Dimensions : 2 x 2
+Capacity   : 4 elements
+Non-zero   : 1
+Sparsity   : 75.0%
+Elements   : 
+  [0][1] = 3.0
+=======================
+
+------------------------------------------------------------
+
+[Test 18] (operator*= update): [PASS]
+
+Current state:
+===SparseMatrix Info===
+Dimensions : 3 x 3
+Capacity   : 9 elements
+Non-zero   : 1
+Sparsity   : 88.9%
+Elements   : 
+  [1][1] = 10.0
+=======================
+
+------------------------------------------------------------
+
+[Test 19] (operator*= non existing element throws): [PASS]
+
+  Exception: Cannot update non-existing element!
+
+------------------------------------------------------------
+
+[Test 20] (total order: !(a<b) && !(b<a) => a==b): [PASS]
+
+============================================================
+                  All tests passed!
+============================================================
+

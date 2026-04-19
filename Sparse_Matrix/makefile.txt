@@ -1,0 +1,28 @@
+all: demo test
+
+# build module .o
+SparseMatrix.o: SparseMatrix.cpp SparseMatrix.h
+	g++ -c SparseMatrix.cpp -o SparseMatrix.o
+
+# build demo
+demo: SparseMatrix.o demo.cpp
+	g++ demo.cpp SparseMatrix.o -o demo
+
+# run demo
+run_demo: demo
+	./demo
+
+# build test
+test: SparseMatrix.o test.cpp
+	g++ test.cpp SparseMatrix.o -o test
+
+# run test
+run_test: test
+	./test 2>&1 | tee log.txt
+
+# clean everything
+clean:
+	rm -f *.o demo test log.txt
+
+# rebuild from scratch
+rebuild: clean all
